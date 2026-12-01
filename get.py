@@ -3,8 +3,8 @@ import json
 import requests
 from datetime import datetime, timezone
 
-username = sys.argv[1]
-filename = sys.argv[2]
+username = sys.argv[1] 
+filename = sys.argv[2] # /data/raw_daily.json
 
 url = f"https://www.credly.com/users/{username}/badges.json"
 
